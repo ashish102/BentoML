@@ -1,0 +1,28 @@
+{
+  "categorical_feature1": {
+    "classes": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "mapping": {
+      "A": 0,
+      "B": 1,
+      "C": 2,
+      "D": 3
+    }
+  },
+  "categorical_feature2": {
+    "classes": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "mapping": {
+      "X": 0,
+      "Y": 1,
+      "Z": 2
+    }
+  }
+}
