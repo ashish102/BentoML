@@ -1,0 +1,87 @@
+[run]
+# Coverage.py configuration
+
+# Source packages to measure
+source = .
+
+# Omit specific files from coverage
+omit =
+    */tests/*
+    */test_*.py
+    */__pycache__/*
+    */site-packages/*
+    */venv/*
+    */virtualenv/*
+    */.venv/*
+    setup.py
+    */migrations/*
+    main.py
+    log_test.py
+
+# Parallel mode for multiprocessing
+parallel = True
+
+# Branch coverage
+branch = True
+
+[report]
+# Reporting options
+
+# Precision for coverage percentage
+precision = 2
+
+# Show missing lines
+show_missing = True
+
+# Skip covered files
+skip_covered = False
+
+# Skip empty files
+skip_empty = True
+
+# Fail if coverage is below threshold (optional)
+# fail_under = 80
+
+# Exclude lines from coverage
+exclude_lines =
+    # Standard pragma
+    pragma: no cover
+
+    # Debug code
+    def __repr__
+    def __str__
+
+    # Defensive programming
+    raise AssertionError
+    raise NotImplementedError
+
+    # Non-runnable code
+    if __name__ == .__main__.:
+    if TYPE_CHECKING:
+    if typing.TYPE_CHECKING:
+
+    # Abstract methods
+    @abstract
+    @abc.abstractmethod
+    @abstractmethod
+
+    # Overloaded functions
+    @overload
+
+    # Pass statements
+    pass
+
+    # Ellipsis
+    \.\.\.
+
+[html]
+# HTML report options
+directory = htmlcov
+
+[xml]
+# XML report options
+output = coverage.xml
+
+[json]
+# JSON report options
+output = coverage.json
